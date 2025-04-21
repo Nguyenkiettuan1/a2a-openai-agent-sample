@@ -67,7 +67,7 @@ class OpenAICurrencyAgent:
     )
 
     def __init__(self):
-        self.model = "gpt-4o-mini-2024-07-18"
+        self.model = "gpt-4o-mini"
         self.tools = [get_exchange_rate]
 
         self.oai_agent = Agent(
